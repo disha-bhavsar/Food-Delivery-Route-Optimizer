@@ -71,11 +71,11 @@ This project simulates that problem using graph-based pathfinding.
 
 ## 📸 Screenshots
 
-<img width="996" height="639" alt="image" src="https://github.com/user-attachments/assets/9b9a4f82-872e-492f-ba39-c4c7567fffb9" />
-<img width="999" height="627" alt="image" src="https://github.com/user-attachments/assets/505ad464-c211-44b7-a29f-4e3f2ef1a251" />
-<img width="1000" height="635" alt="image" src="https://github.com/user-attachments/assets/9b7bb150-7f5c-48c6-b4cd-00a300c74791" />
-<img width="992" height="625" alt="image" src="https://github.com/user-attachments/assets/fdf1929b-416e-48a8-a16d-e070109e87cf" />
-<img width="995" height="632" alt="image" src="https://github.com/user-attachments/assets/7017af30-6506-47c2-8e60-ab92aafc8184" />
+<img width="996" height="639" alt="image" src="https://github.com/user-attachments/assets/9b9a4f82-872e-492f-ba39-c4c7567fffb9" /> <br><br>
+<img width="999" height="627" alt="image" src="https://github.com/user-attachments/assets/505ad464-c211-44b7-a29f-4e3f2ef1a251" /> <br><br>
+<img width="1000" height="635" alt="image" src="https://github.com/user-attachments/assets/9b7bb150-7f5c-48c6-b4cd-00a300c74791" /><br><br>
+<img width="992" height="625" alt="image" src="https://github.com/user-attachments/assets/fdf1929b-416e-48a8-a16d-e070109e87cf" /><br><br>
+<img width="995" height="632" alt="image" src="https://github.com/user-attachments/assets/7017af30-6506-47c2-8e60-ab92aafc8184" /><br><br>
 
 
 
